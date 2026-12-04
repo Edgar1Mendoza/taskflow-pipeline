@@ -29,9 +29,7 @@ htmlcov/
 .ruff_cache/
 .mypy_cache/
 
-# raw data, staging, processed and database files
-data/
-raw/
+# Staging, processed data and database files
 staging/
 processed/
 *.csv
@@ -50,6 +48,16 @@ target/
 dbt_packages/
 logs/
 *.log
+
+# Allowed raw data and intermediate files
+!data/
+!data/raw/
+!data/events/
+!data/raw/suscripciones.csv
+!data/raw/usuarios.csv
+!data/raw/workspaces.csv
+!data/events/eventos_producto.jsonl
+!data/events/eventos_duplicados_sample.jsonl
 
 # Enviroment variables and credentials
 .env

@@ -24,6 +24,16 @@ The data ecosystem bridges application operations with the Data Warehouse:
 * **Transformation:** **dbt Core** (Dimensional modeling and analytical marts)
 * **BI & Visualization:** Looker
 
+## Data Sets
+
+| Dataset | Raw CSV | Events (JSONL) |
+| :--- | :--- | :--- |
+| Subscriptions | [suscriptiones.csv](data/raw/suscripciones.csv) | — |
+| Users | [usuarios.csv](data/raw/usuarios.csv) | — |
+| Workspaces | [workspaces.csv](data/raw/workspaces.csv) | — |
+| Product Events | — | [eventos_producto.jsonl](data/events/eventos_producto.jsonl) |
+| Duplicate Events Sample | — | [eventos_duplicados_sample.jsonl](data/events/eventos_duplicados_sample.jsonl) |
+
 ```text
 [App Backend (Django/PG)] ──(CDC/Sync)──┐
                                         ▼
