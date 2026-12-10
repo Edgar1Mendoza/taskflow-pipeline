@@ -4,8 +4,6 @@ from pathlib import Path
 from pydantic import Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
-# Si este archivo vive en /Users/edgar1mendoza/Documents/taskflow-pipeline/src/config.py,
-# parent.parent apunta a /Users/edgar1mendoza/Documents/taskflow-pipeline
 BASE_DIR: Path = Path(__file__).resolve().parent.parent
 SRC_DIR: Path = Path(__file__).resolve().parent
 LOG_DIR: Path = BASE_DIR / "logs"
@@ -26,8 +24,6 @@ logger = logging.getLogger("taskflow_config")
 
 
 class Settings(BaseSettings):
-    """Configuración centralizada de rutas y parámetros del pipeline TaskFlow."""
-
     base_dir: Path = Field(default=BASE_DIR, alias="TASKFLOW_BASE_DIR")
     src_dir: Path = Field(default=SRC_DIR, alias="TASKFLOW_SRC_DIR")
     data_dir: Path = Field(default=BASE_DIR / "data", alias="TASKFLOW_DATA_DIR")
